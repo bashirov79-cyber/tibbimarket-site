@@ -11,6 +11,9 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ %{REQUEST_SCHEME}://%1%{REQUEST_URI} [L,R=301]
 
+# Silinmiş "Tibb çantaları" bölməsi -> İlk yardım
+RewriteRule ^(ru/)?(tibb-cantalari|florida-deri-canta-qara|florida-deri-canta-qehveyi|super-texas-deri-tibb-cantasi-qara|supertexas-leather-tibb-cantasi-qehveyi|valigetta-prime-deri-tibb-cantasi-qehveyi|kansas-skay-tibb-cantasi-qara|kansas-skay-tibb-cantasi|kansas-skay-tibb-cantasi-elektrik-mavisi|texas-skay-tibb-cantasi-qara)\.html$ /$1ilk-yardim.html [L,R=301]
+
 # /index.html -> /
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
 RewriteRule ^(.*/)?index\.html$ /$1 [L,R=301]
