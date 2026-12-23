@@ -1,0 +1,671 @@
+{
+ "evde-xesteye-qulluq": {
+  "icon": "reabilitasiya",
+  "hint": [
+   "reabilitasiya",
+   "tibbi-mebel"
+  ],
+  "h1": {
+   "az": "Evdə xəstəyə qulluq",
+   "ru": "Уход за больным дома"
+  },
+  "sub": {
+   "az": "Çarpayı, walker, inqalyator",
+   "ru": "Кровать, ходунки, ингалятор"
+  },
+  "groups": [
+   [
+    "Çarpayı və yataq",
+    "Кровать и постель",
+    [
+     2527,
+     2544,
+     2582,
+     2542,
+     2524,
+     3266,
+     2538,
+     2534
+    ]
+   ],
+   [
+    "Yeriş və daşınma",
+    "Ходьба и перемещение",
+    [
+     2913,
+     2900,
+     2911,
+     2903,
+     2522
+    ]
+   ],
+   [
+    "Tənəffüs",
+    "Дыхание",
+    [
+     2898,
+     2318,
+     2320,
+     4594,
+     2304,
+     2300
+    ]
+   ]
+  ],
+  "az_": {
+   "blocks": [
+    [
+     "p",
+     "Yaxınınız xəstəxanadan evə qayıdırsa və ya artıq təkbaşına gezə bilmirsə, evi əvvəlcədən hazırlamaq hər iki tərəfin işini yüngülləşdirir. Hər şeyi birdən almaq lazım deyil. Əvvəl həkimlə danışın, sonra aşağıdakı cədvəldən vəziyyətə uyğun olanı seçin."
+    ],
+    [
+     "table",
+     [
+      [
+       "Vəziyyət",
+       "Nə kömək edir"
+      ],
+      [
+       "Günün çoxunu yataqda keçirir",
+       "Tibbi çarpayı, köpüklü hava döşəyi, çarpayıyanı masa"
+      ],
+      [
+       "Özü qalxa bilmir",
+       "Motorlu çarpayı, xəstə daşıma lifti"
+      ],
+      [
+       "Çətin yeriyir",
+       "Walker, təkərli walker, rollator"
+      ],
+      [
+       "Yeriyə bilmir",
+       "Əlil arabası"
+      ],
+      [
+       "Tənəffüs problemləri var",
+       "İnqalyator, pulsoksimetr, həkim təyin edibsə, oksigen balonu"
+      ],
+      [
+       "Evdə sistem qoşulur",
+       "Sistem asqısı"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Çarpayını necə seçmək olar"
+    ],
+    [
+     "ul",
+     [
+      "<b>Mexaniki çarpayı.</b> Yalnız arxa hissə əl ilə qalxır. Xəstənin yanında daim köməkçi varsa, uyğundur.",
+      "<b>İki motorlu çarpayı.</b> Arxa və diz hissəsi pultla qalxır. Xəstə vəziyyətini özü dəyişə bilir.",
+      "<b>Üç motorlu çarpayı.</b> Hündürlük də pultla dəyişir. Bu, qulluq edənin belini qoruyur."
+     ]
+    ],
+    [
+     "p",
+     "Döşək sifariş ölçüsünə görə hazırlanır. Köpüklü hava döşəyi çarpayının üstünə qoyulur və yataq yarası riskini azaltmağa kömək edir. Bununla belə, xəstənin vəziyyətini müntəzəm dəyişmək lazımdır."
+    ],
+    [
+     "h",
+     "Yerimək üçün köməkçini necə seçmək olar"
+    ],
+    [
+     "ul",
+     [
+      "<b>Adi walker</b> ən dayanıqlısıdır, hündürlüyü tənzimlənir və qatlanır.",
+      "<b>Təkərli walker</b> öndə 2 təkərlidir, onu qaldırmaq yox, itələmək lazımdır.",
+      "<b>Rollator</b> əl əyləcləri və səbəti ilə küçə üçün rahatdır. Tarazlığını yaxşı saxlaya bilməyən insana adi walker daha təhlükəsizdir.",
+      "<b>Əlil arabası W210</b> qatlanır və avtomobildə daşınır. Almazdan əvvəl qapıların enini ölçün."
+     ]
+    ],
+    [
+     "h",
+     "Oksigen və inqalyator haqqında vacib qeyd"
+    ],
+    [
+     "ul",
+     [
+      "Oksigeni yalnız həkim təyin edir. Axın sürətini özünüz artırmayın.",
+      "Balon olan otaqda siqaret çəkilmir, açıq alov və qızdırıcı yaxın qoyulmur. Klapanı və reduktoru yağlamaq olmaz.",
+      "İnqalyatora hansı dərmanın töküləcəyini həkim deyir.",
+      "Pulsoksimetr yalnız göstərici verir, diaqnoz qoymur. Rəqəm həkimin dediyi həddən aşağıdırsa, təngnəfəslik və ya dodaqlarda göyərmə varsa, dərhal 103-ə zəng edin."
+     ]
+    ],
+    [
+     "faq",
+     "Çarpayını evə gətirirsiniz?",
+     "Bəli. Bakıda 100 AZN və yuxarı sifarişlərdə çatdırılma pulsuzdur, regionlara ödənişlidir. Sifarişdə mərtəbəni və liftin olub-olmadığını yazın."
+    ],
+    [
+     "faq",
+     "Uşaq üçün inqalyator var?",
+     "Bəli, Nimo uşaq modeli meymun oyuncağı formasındadır, uşaq prosedurdan az qorxur. Standart modeldə həm böyük, həm də uşaq maskası var."
+    ],
+    [
+     "faq",
+     "Hansını seçəcəyimi bilmirəm. Nə edim?",
+     "Xəstənin yaşını, çəkisini və nə edə bilmədiyini WhatsApp-da yazın. Uyğun variantları deyək."
+    ]
+   ],
+   "title": "Evdə xəstəyə qulluq üçün nə lazımdır?",
+   "desc": "Yataq xəstəsi və yaşlı insan üçün çarpayı, döşək, əlil arabası, walker, pulsoksimetr, inqalyator. Nəyi necə seçmək olar, sadə dildə."
+  },
+  "ru_": {
+   "blocks": [
+    [
+     "p",
+     "Если близкий возвращается из больницы или больше не может ходить сам, дом лучше подготовить заранее. Покупать всё сразу не нужно. Сначала поговорите с врачом, затем выберите из таблицы то, что подходит к ситуации."
+    ],
+    [
+     "table",
+     [
+      [
+       "Ситуация",
+       "Что помогает"
+      ],
+      [
+       "Проводит в постели большую часть дня",
+       "Медицинская кровать, ячеистый воздушный матрас, прикроватный столик"
+      ],
+      [
+       "Не может встать сам",
+       "Кровать с электроприводом, подъёмник для пациента"
+      ],
+      [
+       "Ходит с трудом",
+       "Ходунки, ходунки на колёсах, роллатор"
+      ],
+      [
+       "Не может ходить",
+       "Инвалидная коляска"
+      ],
+      [
+       "Есть проблемы с дыханием",
+       "Ингалятор, пульсоксиметр, по назначению врача кислородный баллон"
+      ],
+      [
+       "Дома ставят капельницу",
+       "Стойка для капельницы"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Как выбрать кровать"
+    ],
+    [
+     "ul",
+     [
+      "<b>Механическая.</b> Вручную поднимается только спинка. Подходит, если рядом всегда есть помощник.",
+      "<b>С 2 моторами.</b> Спинка и коленная секция управляются с пульта. Человек может менять положение сам.",
+      "<b>С 3 моторами.</b> С пульта меняется и высота. Это бережёт спину того, кто ухаживает."
+     ]
+    ],
+    [
+     "p",
+     "Матрас изготавливается по размеру заказчика. Ячеистый воздушный матрас кладут поверх обычного, он помогает снизить риск пролежней. Менять положение больного всё равно нужно регулярно."
+    ],
+    [
+     "h",
+     "Как выбрать опору для ходьбы"
+    ],
+    [
+     "ul",
+     [
+      "<b>Обычные ходунки</b> самые устойчивые, регулируются по высоте и складываются.",
+      "<b>Ходунки на колёсах</b> с 2 передними колёсами нужно не поднимать, а катить.",
+      "<b>Роллатор</b> с ручными тормозами и корзиной удобен на улице. Если человек плохо держит равновесие, безопаснее обычные ходунки.",
+      "<b>Коляска W210</b> складывается и перевозится в машине. Перед покупкой измерьте ширину дверей."
+     ]
+    ],
+    [
+     "h",
+     "Важно про кислород и ингалятор"
+    ],
+    [
+     "ul",
+     [
+      "Кислород назначает только врач. Не увеличивайте поток самостоятельно.",
+      "В комнате с баллоном не курят, открытый огонь и обогреватель держат подальше. Смазывать вентиль и редуктор нельзя.",
+      "Какой препарат заливать в ингалятор, говорит врач.",
+      "Пульсоксиметр даёт только показатель, а не диагноз. Если цифра ниже указанной врачом, есть одышка или синеют губы, сразу звоните 103."
+     ]
+    ],
+    [
+     "faq",
+     "Вы доставите кровать домой?",
+     "Да. В Баку доставка бесплатная при заказе от 100 AZN, в регионы платная. Укажите в заказе этаж и есть ли лифт."
+    ],
+    [
+     "faq",
+     "Есть ли ингалятор для ребёнка?",
+     "Да, детская модель Nimo сделана в виде обезьянки, ребёнок меньше боится процедуры. В стандартном комплекте есть и взрослая, и детская маска."
+    ],
+    [
+     "faq",
+     "Не знаю, что выбрать. Что делать?",
+     "Напишите в WhatsApp возраст, вес и что человеку трудно делать. Подскажем подходящие варианты."
+    ]
+   ],
+   "title": "Что нужно для ухода за больным дома?",
+   "desc": "Кровать, матрас, инвалидная коляска, ходунки, пульсоксиметр, ингалятор для лежачего и пожилого человека. Как выбрать, простым языком."
+  }
+ },
+ "tibb-telebesi-ucun": {
+  "icon": "stetoskoplar",
+  "hint": [
+   "stetoskoplar",
+   "anatomik-modeller"
+  ],
+  "h1": {
+   "az": "Tibb tələbəsi üçün",
+   "ru": "Для студента-медика"
+  },
+  "sub": {
+   "az": "Birinci stetoskop və alətlər",
+   "ru": "Первый стетоскоп и инструменты"
+  },
+  "groups": [
+   [
+    "Stetoskoplar",
+    "Стетоскопы",
+    [
+     3891,
+     3889,
+     3843,
+     3847,
+     3852,
+     3822,
+     3768,
+     3878
+    ]
+   ],
+   [
+    "Müayinə alətləri",
+    "Инструменты для осмотра",
+    [
+     3693,
+     3740,
+     3128,
+     3111,
+     3679,
+     3546
+    ]
+   ],
+   [
+    "Anatomik modellər",
+    "Анатомические модели",
+    [
+     4143,
+     4141,
+     4147,
+     4111,
+     4130,
+     4165
+    ]
+   ]
+  ],
+  "az_": {
+   "blocks": [
+    [
+     "p",
+     "Tibb təhsilində bütün alətlər birinci kursda lazım olmur. Əvvəl stetoskop alınır, qalanları klinik kurslara keçəndə əlavə edilir. Almazdan əvvəl müəllimin tələbini soruşun, bəzi kafedraların öz siyahısı olur."
+    ],
+    [
+     "table",
+     [
+      [
+       "Mərhələ",
+       "Nə lazım olur"
+      ],
+      [
+       "1–2-ci kurs, anatomiya",
+       "Mini skelet, kəllə modeli, orqan modelləri"
+      ],
+      [
+       "Klinikədən əvvəl",
+       "Birinci stetoskop, diaqnostik fənər"
+      ],
+      [
+       "Klinik kurslar",
+       "İkitərəfli stetoskop, oto-oftalmoskop dəsti"
+      ],
+      [
+       "İnternatura, rezidentura",
+       "Kardioloji və ya rəqəmsal stetoskop, dermatoskop, binokulyar lupa"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Birinci stetoskopu necə seçməli"
+    ],
+    [
+     "ul",
+     [
+      "<b>Littmann Lightweight II S.E.</b> cəmi 118 q çəkir. Təzyiq ölçmək və sadə müayinə üçün rahat başlanğıc modelidir.",
+      "<b>Littmann Classic III</b> ən universal seçimdir: bir tərəfi böyüklər (43 mm), o biri uşaqlar (33 mm) üçündür. Tələbəlikdən sonra da istifadə olunur.",
+      "<b>Littmann Classic II Pediatric</b> pediatriya seçənlər üçündür.",
+      "<b>Littmann Cardiology IV</b> ürək səsləri ilə çox işləyənlər üçündür. Birinci kursda şərt deyil.",
+      "<b>Littmann CORE</b> səsi gücləndirir, Bluetooth ilə telefona ötürür və yazmağa imkan verir."
+     ]
+    ],
+    [
+     "p",
+     "Rəng yalnız zövq məsələsidir, səs keyfiyyətinə təsir etmir. Qrup yoldaşlarından fərqli rəng seçmək stetoskopun qarışmamasına kömək edir."
+    ],
+    [
+     "h",
+     "Stetoskopa necə qulluq etməli"
+    ],
+    [
+     "ul",
+     [
+      "Membranı və borunu spirtli salfetlə silin, suya salmayın və avtoklavlamayın.",
+      "Boruna daim keyimin üstündən taxın: dəri yağı borunu bərkidir.",
+      "Günəş altında və isti avtomobildə saxlamayın."
+     ]
+    ],
+    [
+     "faq",
+     "Otoskop və oftalmoskopu ayrıca, yoxsa dəst kimi almaq olar?",
+     "Tələbə üçün dəst rahatdır: bir tutacağa hər iki başlıq taxılır. Məsələn, Parker dəstində tutacaq, otoskop və oftalmoskop başlıqları bir qutudadır."
+    ],
+    [
+     "faq",
+     "Evdə öyrənmək üçün hansı model uyğundur?",
+     "Mini skelet və yarım ölçülü 16 hissəli mini torso masaya sığır və hissələrə ayrılır."
+    ],
+    [
+     "faq",
+     "Qrup üçün birlikdə sifariş verə bilərik?",
+     "Bəli. Model və rənglərin siyahısını WhatsApp-da yazın, qiyməti birlikdə hesablayaq."
+    ]
+   ],
+   "title": "Tibb tələbəsi üçün stetoskop və alətlər",
+   "desc": "Birinci stetoskopu necə seçməli? Tələbə və rezident üçün Littmann modelləri, otoskop, fənər və anatomik modellər, kurslara görə."
+  },
+  "ru_": {
+   "blocks": [
+    [
+     "p",
+     "Все инструменты на первом курсе не нужны. Сначала покупают стетоскоп, остальное добавляют на клинических курсах. Перед покупкой узнайте требования преподавателя: у некоторых кафедр есть свой список."
+    ],
+    [
+     "table",
+     [
+      [
+       "Этап",
+       "Что понадобится"
+      ],
+      [
+       "1–2 курс, анатомия",
+       "Мини-скелет, модель черепа, модели органов"
+      ],
+      [
+       "Перед клиникой",
+       "Первый стетоскоп, диагностический фонарик"
+      ],
+      [
+       "Клинические курсы",
+       "Двусторонний стетоскоп, набор отоскоп + офтальмоскоп"
+      ],
+      [
+       "Интернатура, резидентура",
+       "Кардиологический или цифровой стетоскоп, дерматоскоп, бинокулярная лупа"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Как выбрать первый стетоскоп"
+    ],
+    [
+     "ul",
+     [
+      "<b>Littmann Lightweight II S.E.</b> весит всего 118 г. Удобная начальная модель для измерения давления и простого осмотра.",
+      "<b>Littmann Classic III</b> — самый универсальный выбор: одна сторона для взрослых (43 мм), вторая для детей (33 мм). Пригодится и после учёбы.",
+      "<b>Littmann Classic II Pediatric</b> подойдёт тем, кто выбрал педиатрию.",
+      "<b>Littmann Cardiology IV</b> нужен тем, кто много работает с тонами сердца. На первом курсе не обязателен.",
+      "<b>Littmann CORE</b> усиливает звук, передаёт его на телефон по Bluetooth и позволяет записывать."
+     ]
+    ],
+    [
+     "p",
+     "Цвет — вопрос вкуса, на звук он не влияет. Стетоскоп необычного для группы цвета сложнее перепутать."
+    ],
+    [
+     "h",
+     "Как ухаживать за стетоскопом"
+    ],
+    [
+     "ul",
+     [
+      "Протирайте мембрану и трубку спиртовой салфеткой, не погружайте в воду и не автоклавируйте.",
+      "Носите поверх воротника: от кожного жира трубка твердеет.",
+      "Не оставляйте на солнце и в нагретой машине."
+     ]
+    ],
+    [
+     "faq",
+     "Отоскоп и офтальмоскоп брать отдельно или набором?",
+     "Студенту удобнее набор: обе головки надеваются на одну рукоятку. Например, в наборе Parker рукоятка, головка отоскопа и головка офтальмоскопа лежат в одной коробке."
+    ],
+    [
+     "faq",
+     "Какая модель подойдёт для занятий дома?",
+     "Мини-скелет и мини-торс из 16 частей в половину размера помещаются на столе и разбираются."
+    ],
+    [
+     "faq",
+     "Можно заказать на всю группу?",
+     "Да. Пришлите в WhatsApp список моделей и цветов, рассчитаем всё вместе."
+    ]
+   ],
+   "title": "Стетоскоп и инструменты для студента-медика",
+   "desc": "Как выбрать первый стетоскоп? Модели Littmann, отоскопы, фонарики и анатомические модели для студента и резидента, по курсам."
+  }
+ },
+ "avtomobil-ve-ofis-ucun-ilk-yardim": {
+  "icon": "ilk-yardim",
+  "hint": [
+   "ilk-yardim"
+  ],
+  "h1": {
+   "az": "Avtomobil və ofis üçün ilk yardım",
+   "ru": "Первая помощь для авто и офиса"
+  },
+  "sub": {
+   "az": "Çanta, şkaf, defibrillyator",
+   "ru": "Аптечка, шкаф, дефибриллятор"
+  },
+  "groups": [
+   [
+    "Çantalar və şkaf",
+    "Аптечки и шкаф",
+    [
+     2915,
+     2315,
+     2917,
+     3135
+    ]
+   ],
+   [
+    "Əlavə vasitələr",
+    "Дополнительные средства",
+    [
+     3132,
+     4069,
+     4066,
+     4053
+    ]
+   ],
+   [
+    "Defibrillyatorlar",
+    "Дефибрилляторы",
+    [
+     468800,
+     468783,
+     4579,
+     2811,
+     2807,
+     2803
+    ]
+   ]
+  ],
+  "az_": {
+   "blocks": [
+    [
+     "p",
+     "İlk yardım çantası lazım olanda əl altında, tam və vaxtı keçməmiş olmalıdır. Avtomobil üçün kiçik qutu, ofis üçün divara bərkidilən çanta və ya şkaf rahatdır. Adamın çox olduğu yerdə isə defibrillyator haqqında da düşünməyə dəyər."
+    ],
+    [
+     "table",
+     [
+      [
+       "Yer",
+       "Uyğun seçim",
+       "Ölçü"
+      ],
+      [
+       "Şəxsi avtomobil, taksi, furqon",
+       "FirstPlus avtomobil çantası",
+       "25,5 × 16,2 × 8 sm"
+      ],
+      [
+       "Kiçik ofis, emalatxana",
+       "FirstPlus iş yeri çantası, divar bərkidicisi ilə",
+       "32,2 × 24,2 × 12,2 sm"
+      ],
+      [
+       "Mağaza, otel, idman zalı",
+       "FirstPlus ilk yardım şkafı, 7 rəf",
+       "45 × 30 × 10 sm"
+      ],
+      [
+       "Öz tortibini yığmaq istəyən",
+       "Boş Smart çanta, kiçik",
+       "45 × 28 × 28 sm"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Seçimdə nəyə baxmaq lazımdır"
+    ],
+    [
+     "ul",
+     [
+      "<b>Yer.</b> Çantanı hər kəsin bildiyi, açıq yerdə saxlayın. FirstPlus iş yeri çantası parlaq narıncıdır, zəif işıqda da seçilir.",
+      "<b>Tərkib siyahısı.</b> Onu çantanın içində saxlayın. Nəyin bitdiyini və vaxtının keçdiyini bunun ilə yoxlamaq asandır.",
+      "<b>Yoxlama.</b> Altı aydan bir çantaya baxın. İstifadə olunanı dərhal tamamlayın.",
+      "<b>Əlavələr.</b> Turniket ağır qanaxma, süni tənəffüs maskası isə reanimasiya üçündür. Hər ikisindən istifadəni təlimdə öyrənmək yaxşıdır."
+     ]
+    ],
+    [
+     "h",
+     "Defibrillyator haqqında qısaca"
+    ],
+    [
+     "p",
+     "AED ürək ritmini özü yoxlayır və yalnız lazım olduğu halda boruşalma verir. Huşsuz, normal nəfəs almayan insan üçün əvvəlcə 103-ə zəng edin, sonra döş qəfəsinə təzyiqə başlayın və cihaz gətirilib qoşulanda onun göstərişinə əməl edin. Kataloqdakı modellərin hamısında uşaq rejimi var."
+    ],
+    [
+     "faq",
+     "Bu çanta texniki baxış üçün uyğundur?",
+     "Tələblər dəyişə bilər. Baxış məntəqəsinin tələb etdiyi siyahını bizə göndərin, çantanın tərkibi ilə tutuşduraq."
+    ],
+    [
+     "faq",
+     "Çantanın içində dərman var?",
+     "Çantalarda sarğı və ilk yardım vasitələri olur. Tam tərkibi sifarişdən əvvəl soruşun. Öz dərmanlarınızı ayrıca, təlimatına uyğun saxlayın: isti avtomobil çox dərmana zərər verir."
+    ],
+    [
+     "faq",
+     "Bir neçə avtomobil üçün hesab-faktura olar?",
+     "Bəli, şirkətlərə hesab-faktura təqdim edirik. Sayını yazın, qiyməti hesablayaq."
+    ]
+   ],
+   "title": "Avtomobil və ofis üçün ilk yardım çantası",
+   "desc": "Avtomobil, ofis, mağaza və idman zalı üçün ilk yardım çantası və şkafı, turniket, defibrillyator. Ölçülər və seçim bir səhifədə."
+  },
+  "ru_": {
+   "blocks": [
+    [
+     "p",
+     "Аптечка должна быть под рукой, полной и с действующим сроком годности. Для машины удобна небольшая коробка, для офиса — аптечка или шкаф с креплением на стену. Там, где бывает много людей, стоит подумать и о дефибрилляторе."
+    ],
+    [
+     "table",
+     [
+      [
+       "Место",
+       "Подходящий вариант",
+       "Размер"
+      ],
+      [
+       "Личный автомобиль, такси, фургон",
+       "Автомобильная аптечка FirstPlus",
+       "25,5 × 16,2 × 8 см"
+      ],
+      [
+       "Небольшой офис, мастерская",
+       "Аптечка FirstPlus для рабочего места, с настенным креплением",
+       "32,2 × 24,2 × 12,2 см"
+      ],
+      [
+       "Магазин, отель, спортзал",
+       "Шкаф первой помощи FirstPlus, 7 полок",
+       "45 × 30 × 10 см"
+      ],
+      [
+       "Для самостоятельной комплектации",
+       "Пустая сумка Smart, малая",
+       "45 × 28 × 28 см"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "На что смотреть при выборе"
+    ],
+    [
+     "ul",
+     [
+      "<b>Место.</b> Держите аптечку на виду, где её найдёт каждый. Аптечка FirstPlus для рабочего места ярко-оранжевая, её видно и при слабом свете.",
+      "<b>Список состава.</b> Храните его внутри. По нему легко проверить, что закончилось и что просрочено.",
+      "<b>Проверка.</b> Осматривайте аптечку раз в полгода. Использованное восполняйте сразу.",
+      "<b>Дополнения.</b> Турникет нужен при сильном кровотечении, маска для искусственного дыхания — при реанимации. Пользоваться ими лучше научиться на курсе."
+     ]
+    ],
+    [
+     "h",
+     "Коротко о дефибрилляторе"
+    ],
+    [
+     "p",
+     "AED сам проверяет ритм сердца и даёт разряд только тогда, когда он нужен. Если человек без сознания и не дышит нормально, сначала звоните 103, затем начинайте нажатия на грудную клетку, а когда принесут прибор, выполняйте его подсказки. Детский режим есть у всех моделей каталога."
+    ],
+    [
+     "faq",
+     "Подойдёт ли аптечка для техосмотра?",
+     "Требования могут меняться. Пришлите список, который требует пункт осмотра, сверим его с составом аптечки."
+    ],
+    [
+     "faq",
+     "Есть ли в аптечке лекарства?",
+     "В аптечках перевязочные материалы и средства первой помощи. Полный состав уточните до заказа. Свои лекарства храните отдельно, по инструкции: нагретая машина портит многие препараты."
+    ],
+    [
+     "faq",
+     "Можно счёт-фактуру на несколько машин?",
+     "Да, компаниям мы выставляем счёт-фактуру. Напишите количество, рассчитаем цену."
+    ]
+   ],
+   "title": "Аптечка первой помощи для авто и офиса",
+   "desc": "Аптечки и шкаф первой помощи, турникет, дефибриллятор для машины, офиса, магазина и спортзала. Размеры и выбор на одной странице."
+  }
+ }
+}

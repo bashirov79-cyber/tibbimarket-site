@@ -103,14 +103,23 @@ for dirpath in (root, os.path.join(root, 'ru')):
             s = re.sub(r'<li>\d+ (məhsul|товар\w*)</li>', lambda m: f'<li>{total} {m.group(1)}</li>', s, count=1)
         if s != o: open(fp, 'w', encoding='utf-8').write(s)
 
+import guides
+GUIDES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'guides.json'), encoding='utf-8'))
+guides.run(S, GUIDES, root, domain)
+
 # ---------- 4. axtarış, sitemap, llms.txt ----------
 order = sorted(S.P, reverse=True)
 for lang, f in (('az', 'search.json'), ('ru', 'ru/search.json')):
     json.dump([S.search_entry(S.P[i], lang) for i in order], open(os.path.join(root, f), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 smp = os.path.join(root, 'sitemap.xml')
 prev = re.findall(r'<loc>([^<]+)</loc>', open(smp, encoding='utf-8').read())
-valid = {f'https://{domain}/{pre}{x}' for pre in ('', 'ru/') for x in [''] + [f'{s}.html' for s in S.d['sections_order']] + [f'{S.P[i]["slug"]}.html' for i in S.P]}
+valid = {f'https://{domain}/{pre}{x}' for pre in ('', 'ru/') for x in [''] + [f'{s}.html' for s in S.d['sections_order']] + [f'{g}.html' for g in GUIDES] + [f'{S.P[i]["slug"]}.html' for i in S.P]}
 locs = [u for u in prev if u in valid]
+for pre in ('', 'ru/'):
+    after = f'https://{domain}/{pre}' + S.d['sections_order'][-1] + '.html'
+    for g in reversed(list(GUIDES)):
+        u = f'https://{domain}/{pre}{g}.html'
+        if u not in locs: locs.insert(locs.index(after) + 1, u)
 for pre in ('', 'ru/'):
     new = [f'https://{domain}/{pre}{S.P[i]["slug"]}.html' for i in order if f'https://{domain}/{pre}{S.P[i]["slug"]}.html' not in locs]
     pos = (locs.index(f'https://{domain}/ru/') if pre == '' else len(locs))
