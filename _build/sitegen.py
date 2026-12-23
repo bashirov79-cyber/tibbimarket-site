@@ -27,7 +27,7 @@ class Site:
         sub(r'<section class="rel">.*?</section>', '{{REL}}')
         sub(r'<div class="tiles">.*?</div>(?=</section>)', '{{TILES}}')
         t = re.sub(r'(<section class="desc"><h2>[^<]*</h2>).*?(</section>)', r'\1{{DESC}}\2', t, count=1, flags=re.S)
-        sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "Product".*?</script>', '{{LDP}}')
+        t = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "Product".*?</script>', '', t, flags=re.S)   # Product sxemi qəsdən yoxdur (qiymətsiz məhsul GSC-də xəta verir)
         sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "BreadcrumbList".*?</script>', '{{LDB}}')
         sub(r'<title>.*?</title>', '<title>{{TITLE}}</title>')
         sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="{{TITLE}}">')
